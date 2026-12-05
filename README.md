@@ -1,4 +1,4 @@
-#Botanica
+##BOTANICA
 
 An interactive, single-file WebGL studio that draws flowers and bouquets as glowing clouds of points joined by fine connection lines. Pick a flower, build your own mixed bouquet, wrap it in paper, rotate it, and export a PNG or an animated GIF of it blooming open.
 
@@ -96,6 +96,4 @@ Any modern browser with WebGL 1 (current Chrome, Edge, Firefox and Safari, on de
 
 A full 15-flower mix is roughly 900k points. Building it takes about a second on a typical machine, and drawing it is light on any GPU from the last several years. If a low-end device struggles, lower the per-species `n` (and `ptsPerTepal` for spider lily) in `SPECIES`.
 
-## License
 
-No license has been chosen yet. Add a `LICENSE` file (for example MIT) before publishing.
